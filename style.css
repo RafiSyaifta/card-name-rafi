@@ -1,0 +1,88 @@
+/* 1. Reset Dasar & Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 2. Mengatur Body biar Card ada di Tengah Layar */
+body {
+    background-color: #1a1a2e; /* Warna gelap ala WPU */
+    color: #fff;
+    min-height: 100vh;
+    
+    /* INI FLEXBOX: Jurus buat nengahin elemen */
+    display: flex;             
+    justify-content: center;   /* Tengah secara Horizontal */
+    align-items: center;       /* Tengah secara Vertikal */
+}
+
+/* 3. Styling Kartu Nama */
+.card {
+    background: #16213e;
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid #6c63ff; /* Border ungu */
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* 4. Styling Foto */
+.photo-area img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Bikin jadi bulat */
+    border: 4px solid #fff;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+/* 5. Styling Teks */
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+/* 6. Styling Skill Tags (Flexbox lagi!) */
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* Jarak antar skill */
+    margin-bottom: 25px;
+}
+
+.skills span {
+    background: #0f3460;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #6c63ff;
+    font-weight: bold;
+}
+
+/* 7. Styling Tombol */
+button {
+    background: #6c63ff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a52d5;
+    transform: scale(1.05); /* Efek membesar dikit pas di hover */
+}
